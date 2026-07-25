@@ -1,0 +1,6 @@
+{
+  "name": "FutureNest",
+  "description": "A premium editorial blogging and content platform focused on Home Decor, Technology, Fashion, and Makeup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
